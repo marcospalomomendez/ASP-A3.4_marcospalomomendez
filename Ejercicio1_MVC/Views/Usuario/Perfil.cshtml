@@ -1,0 +1,15 @@
+﻿@model PerfilViewModel
+
+<h1>@ViewBag.TituloPagina</h1>
+
+<p><strong>Nombre:</strong> @Model.Nombre</p>
+<p><strong>Email:</strong> @Model.Email</p>
+
+@if (Model.EsAdmin)
+{
+    <p>Eres Administrador del sistema.</p>
+}
+
+<footer>
+    Fecha actual: @((string)ViewData["FechaActual"])
+</footer>
